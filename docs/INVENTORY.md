@@ -4,7 +4,7 @@ _Snapshot 2026-12-16. Sources and licenses: see docs/ATTRIBUTION.md._
 
 ## 00-hub (1)
 
-- `fastware-skills-hub` — Master router for the Fastware skill library — 138 skills across 11 categories (video production, 
+- `entire-steps-hub` — Master router for the Entire Steps skill library — 139 skills across 11 categories (video production, 
 
 ## 01-video-production (9)
 

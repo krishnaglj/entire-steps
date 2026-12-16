@@ -1,9 +1,9 @@
 ---
-name: fastware-skills-hub
-description: Master router for the Fastware skill library — 138 skills across 11 categories (video production, YouTube channel ops, marketing, sales, business ops, design, Claude Code tooling). Use at the start of any task to pick the right skill, or when the user asks "what skills do we have", "which skill should do this", or names a goal without naming a skill.
+name: entire-steps-hub
+description: Master router for the Entire Steps skill library — 139 skills across 11 categories (video production, YouTube channel ops, marketing, sales, business ops, design, Claude Code tooling). Use at the start of any task to pick the right skill, or when the user asks "what skills do we have", "which skill should do this", or names a goal without naming a skill.
 ---
 
-# Fastware Skills Hub
+# Entire Steps Hub
 
 The router for everything installed in `~/.claude/skills`. When a task
 arrives, find its category below, pick the matching skill, and read that

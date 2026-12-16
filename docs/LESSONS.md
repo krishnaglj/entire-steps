@@ -1,6 +1,6 @@
 # Lessons Learned — Claude Code on macOS (Dec 2026)
 
-Everything below was earned across real sessions on the Fastware Mac Studio
+Everything below was earned across real sessions on our Mac Studio
 (Apple M5 Ultra, 96 GB). Technical and workflow lessons only.
 
 ## 1. Local speech-to-text (dictation)

@@ -1,4 +1,4 @@
-# Fastware Skills — the complete Claude Code skill library
+# Entire Steps — the complete Claude Code skill library
 
 **139 agent skills, organized into 11 categories** — video production,
 YouTube channel operations, marketing, sales, business ops, design, and
@@ -9,8 +9,8 @@ best open-source skills found on GitHub (all credited in
 ## Install (any Mac)
 
 ```bash
-git clone https://github.com/krishnaglj/fastware-skills.git
-bash fastware-skills/install.sh
+git clone https://github.com/krishnaglj/entire-steps.git
+bash entire-steps/install.sh
 ```
 
 Then start a new Claude Code session. The installer flattens every skill
@@ -20,7 +20,7 @@ into `~/.claude/skills/`, which is where Claude Code looks.
 
 ```
 skills/
-├── 00-hub/                  fastware-skills-hub — the router skill
+├── 00-hub/                  entire-steps-hub — the router skill
 ├── 01-video-production/     cinematic-film, HyperFrames ×6, media pipelines (9)
 ├── 02-youtube-channel/      yt-script…yt-viral + yt-video-publish (12)
 ├── 03-mac-automation/       mac-computer-use (1)
@@ -42,7 +42,7 @@ docs/
 Everything else is credited third-party work. These four were written in
 our own sessions and are the most opinionated part of the library:
 
-1. **fastware-skills-hub** — routes any task to the right skill
+1. **entire-steps-hub** — routes any task to the right skill
 2. **yt-video-publish** — end-to-end YouTube pipeline incl. Studio automation
 3. **mac-computer-use** — free local screen control (screencapture + cliclick)
 4. **media-understanding** — watch/listen/transcribe everything, all local

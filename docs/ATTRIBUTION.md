@@ -1,11 +1,11 @@
 # Attribution & Licensing Notice
 
 This repository aggregates Claude Code agent skills. **Most skills here were
-not written by Fastware** — they were downloaded from public GitHub
+not written by us** — they were downloaded from public GitHub
 repositories and bulk skill collections. Credit where due:
 
-## Written by us (Fastware / Krishna Gupta sessions)
-- `fastware-skills-hub` — this package's router
+## Written by us (Krishna Gupta sessions)
+- `entire-steps-hub` — this package's router
 - `02-youtube-channel/yt-video-publish` — our YouTube pipeline skill
 - `03-mac-automation/mac-computer-use` — our local cu-loop skill
 - `01-video-production/media-understanding` — our local media pipeline skill
