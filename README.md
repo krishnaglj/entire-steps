@@ -1,6 +1,6 @@
 # Entire Steps — the complete Claude Code skill library
 
-**139 agent skills, organized into 11 categories** — video production,
+**140 agent skills, organized into 11 categories** — video production,
 YouTube channel operations, marketing, sales, business ops, design, and
 Claude Code tooling. Includes skills written in our own sessions plus the
 best open-source skills found on GitHub (all credited in

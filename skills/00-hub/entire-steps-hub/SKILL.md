@@ -1,6 +1,6 @@
 ---
 name: entire-steps-hub
-description: Master router for the Entire Steps skill library — 139 skills across 11 categories (video production, YouTube channel ops, marketing, sales, business ops, design, Claude Code tooling). Use at the start of any task to pick the right skill, or when the user asks "what skills do we have", "which skill should do this", or names a goal without naming a skill.
+description: Master router for the Entire Steps skill library — 140 skills across 11 categories (video production, YouTube channel ops, marketing, sales, business ops, design, Claude Code tooling). Use at the start of any task to pick the right skill, or when the user asks "what skills do we have", "which skill should do this", or names a goal without naming a skill. Routes vague build requests ("make me a SaaS for X") to project-kickoff.
 ---
 
 # Entire Steps Hub
@@ -22,11 +22,14 @@ skill's own SKILL.md — this hub only routes.
 | `07-sales-crm` | 12 | prospecting, outreach, leads, pipeline, CRM automation |
 | `08-business-ops-finance` | 26 | invoicing, payroll, taxes, hiring, reports, SMB ops |
 | `09-design-creative` | 8 | canvas design, themes, art, critique, design systems |
-| `10-claude-code-tooling` | 8 | skill-creator, mcp-builder, webapp-testing, accessibility-review, research |
+| `10-claude-code-tooling` | 9 | skill-creator, mcp-builder, webapp-testing, accessibility-review, research, project-kickoff |
 | `00-hub` | 1 | this router |
 
 ## Routing rules
 
+0. **Vague build request** (a product/website/app described in one or two
+   loose sentences) → `project-kickoff`: research the space first, interview
+   the user into a detailed spec, provision skills, then build.
 1. **Video work** → `cinematic-film` for narrated documentaries/films;
    HyperFrames skills for HTML-composed motion graphics; always
    `yt-video-publish` for the Studio upload step.

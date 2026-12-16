@@ -1,10 +1,10 @@
-# Skill Inventory — 139 skills, 11 categories
+# Skill Inventory — 140 skills, 11 categories
 
 _Snapshot 2026-12-16. Sources and licenses: see docs/ATTRIBUTION.md._
 
 ## 00-hub (1)
 
-- `entire-steps-hub` — Master router for the Entire Steps skill library — 139 skills across 11 categories (video production, 
+- `entire-steps-hub` — Master router for the Entire Steps skill library — 140 skills across 11 categories (video production, 
 
 ## 01-video-production (9)
 
@@ -170,6 +170,7 @@ _Snapshot 2026-12-16. Sources and licenses: see docs/ATTRIBUTION.md._
 - `build-connector` — >
 - `mcp-builder` — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact wi
 - `research-synthesis` — Synthesize user research into themes, insights, and recommendations. Use when you have interview tra
+- `project-kickoff` — Turn a vague build request into a fully specified project: research the space across web/GitHub/YouTube/LinkedIn, interview the user with multiple-choice questions into a detailed spec, provision needed skills, then build.
 - `skill-creator` — Create new skills, modify and improve existing skills, and measure skill performance. Use when users
 - `web-artifacts-builder` — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern fronten
 - `webapp-testing` — Toolkit for interacting with and testing local web applications using Playwright. Supports verifying
