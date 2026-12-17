@@ -1,6 +1,6 @@
 # Entire Steps — the complete Claude Code skill library
 
-**140 agent skills, organized into 11 categories** — video production,
+**141 agent skills, organized into 11 categories** — video production,
 YouTube channel operations, marketing, sales, business ops, design, and
 Claude Code tooling. Includes skills written in our own sessions plus the
 best open-source skills found on GitHub (all credited in
@@ -30,7 +30,7 @@ skills/
 ├── 07-sales-crm/            prospecting, outreach, pipeline (12)
 ├── 08-business-ops-finance/ invoicing, payroll, hiring, ops (26)
 ├── 09-design-creative/      canvas, themes, critique (8)
-└── 10-claude-code-tooling/  skill-creator, mcp-builder, testing (8)
+└── 10-claude-code-tooling/  skill-creator, mcp-builder, testing, intake-questions (10)
 docs/
 ├── INVENTORY.md             every skill, one line each
 ├── LESSONS.md               what we learned building all this
@@ -58,3 +58,5 @@ Want just our four skills? They're isolated under `00-hub`,
 - No credentials, API keys, or customer data anywhere (scanned 2026-12-16).
 - Skills load automatically; the hub skill activates when you ask
   "which skill should do this" or start any task.
+- `intake-questions` activates on every task: Claude asks the clarifying
+  questions before building, never after.
